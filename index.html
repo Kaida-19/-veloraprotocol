@@ -1,0 +1,328 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>$VELORA Protocol — Presale</title>
+  <meta name="description" content="$VELORA — Next-generation DeFi on BNB Chain. Presale & token details." />  <style>
+  /* =====================
+     styles.css (embedded)
+     ===================== */
+  :root{
+    --bg:#071018; /* near-black blue */
+    --panel:#0b1220;
+    --muted:#99a3b3;
+    --accent:#7ef0c7;
+    --glass: rgba(255,255,255,0.04);
+    --glass-2: rgba(255,255,255,0.02);
+    --card-shadow: 0 8px 30px rgba(2,8,23,0.6);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  }
+  html,body{height:100%;}
+  body{
+    margin:0;
+    background: radial-gradient(1200px 600px at 10% 10%, rgba(126,240,199,0.06), transparent),
+                radial-gradient(900px 500px at 90% 80%, rgba(126,240,199,0.03), transparent),
+                var(--bg);
+    color:#e6eef6;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    line-height:1.45;
+  }
+
+  /* Top navigation / hero wrapper */
+  .container{max-width:1100px;margin:0 auto;padding:28px 20px;}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:36px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{
+    width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#0ff2c6,#2b9cf6);box-shadow:0 6px 18px rgba(46,198,170,0.14);display:flex;align-items:center;justify-content:center;font-weight:700;color:#042;
+  }
+  .brand h1{font-size:18px;margin:0}
+  .brand p{margin:0;font-size:12px;color:var(--muted)}
+
+  nav .nav-btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;color:var(--muted);font-size:13px}
+
+  /* HERO */
+  .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start;margin-bottom:36px}
+  .hero-left{padding:28px;border-radius:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:var(--card-shadow)}
+  .kicker{font-size:12px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+  .title{font-size:36px;margin:8px 0 10px}
+  .subtitle{color:var(--muted);font-size:15px;margin-bottom:18px}
+  .action-row{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:12px;font-weight:600;text-decoration:none}
+  .btn-primary{background:linear-gradient(90deg,#3de6b4,#3ec0ff);color:#042}
+  .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+  /* Right panel — presale card */
+  .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:14px;box-shadow:var(--card-shadow)}
+  .presale-title{font-weight:700;margin:0 0 6px}
+  .presale-sub{font-size:13px;color:var(--muted);margin-bottom:12px}
+  .presale-field{background:var(--glass);padding:12px;border-radius:10px;font-family:monospace;font-size:13px;color:#dff8ee;word-break:break-all}
+  .presale-meta{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
+  .meta-item{background:var(--glass-2);padding:10px;border-radius:8px;text-align:center;flex:1}
+  .meta-item strong{display:block;font-size:16px}
+
+  /* Sections */
+  section{margin-bottom:26px}
+  .panel{padding:22px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));box-shadow:0 6px 20px rgba(2,6,18,0.6)}
+  h2{margin:0 0 10px;font-size:20px}
+  p.lead{color:var(--muted);margin-bottom:14px}
+
+  /* tokenomics table */
+  table{width:100%;border-collapse:collapse}
+  th,td{padding:10px;border-bottom:1px solid rgba(255,255,255,0.03);text-align:left}
+  th{color:var(--muted);font-size:13px}
+  td small{color:var(--muted)}
+
+  /* roadmap columns */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .road-step{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005))}
+  .why-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+
+  footer{padding:28px 0;color:var(--muted);text-align:center}
+
+  /* responsive */
+  @media (max-width:980px){
+    .hero{grid-template-columns:1fr}
+    .hero-right{order:2}
+  }
+  @media (max-width:640px){
+    .grid-3{grid-template-columns:1fr}
+    .why-list{grid-template-columns:1fr}
+    .title{font-size:28px}
+  }
+  </style></head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">V</div>
+        <div>
+          <h1>$VELORA PROTOCOL</h1>
+          <p>Next-generation DeFi on BNB Chain</p>
+        </div>
+      </div>
+      <nav>
+        <a class="nav-btn" href="#presale">Buy Presale</a>
+      </nav>
+    </header><!-- HERO -->
+<div class="hero">
+  <div class="hero-left panel">
+    <div class="kicker">$VELORA PROTOCOL</div>
+    <h2 class="title">NEXT‑GENERATION DEFI ON BNB CHAIN</h2>
+    <p class="subtitle">$VELORA is a decentralized financial ecosystem designed to empower users to earn, govern, and grow. With advanced yield strategies, secure vaults, and community governance, $VELORA is built by the community, for the community.</p>
+
+    <div class="action-row">
+      <a class="btn btn-primary" id="buyNowBtn" href="https://www.uniquesale.finance/presale/" target="_blank">BUY PRESALE</a>
+      <a class="btn btn-ghost" href="#tokenomics">Tokenomics</a>
+      <a class="btn btn-ghost" href="#roadmap">Roadmap</a>
+    </div>
+
+    <hr style="margin:18px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+    <h3 style="margin:0 0 8px">Overview</h3>
+    <p class="lead">Community-driven — transparent smart contracts, locked team allocation, and vault strategies designed for sustainable growth.</p>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <div style="flex:1;min-width:180px" class="panel">
+        <strong>Utility</strong>
+        <p class="lead" style="margin:8px 0 0">Staking, governance, liquidity incentives, yield rewards</p>
+      </div>
+      <div style="width:220px" class="panel">
+        <strong>Chain</strong>
+        <p class="lead" style="margin:8px 0 0">BNB Smart Chain (BEP‑20)</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: Presale card -->
+  <aside class="hero-right">
+    <div class="card" id="presale">
+      <h3 class="presale-title">Presale</h3>
+      <div class="presale-sub">Participate in the $VELORA presale</div>
+
+      <!-- PRESALE ADDRESS (updated as requested) -->
+      <div style="font-size:13px;color:var(--muted);margin-bottom:6px">Presale address:</div>
+      <div class="presale-field">0x2286FAF7CE8Deb6747Ea1a6E22746D18B155E84F</div>
+
+      <div class="presale-meta">
+        <div class="meta-item">
+          <small>Price</small>
+          <strong>To be announced</strong>
+        </div>
+        <div class="meta-item">
+          <small>Supply</small>
+          <strong>1,000,000,000</strong>
+        </div>
+      </div>
+
+      <div style="margin-top:14px;display:flex;gap:10px">
+        <!-- BUY PRESALE button replaces Dexscreener -->
+        <a class="btn btn-primary" href="https://www.uniquesale.finance/presale/" target="_blank">BUY PRESALE</a>
+        <a class="btn btn-ghost" href="#contact">Contact</a>
+      </div>
+
+      <p style="font-size:12px;color:var(--muted);margin-top:12px">NFA. Do your own research. Always verify contracts and liquidity.</p>
+    </div>
+  </aside>
+</div>
+
+<!-- VISION & MISSION -->
+<section>
+  <div class="panel">
+    <h2>Vision & Mission</h2>
+    <p class="lead"><strong>Vision:</strong> To become the core engine of sustainable DeFi, bridging real-world utility with blockchain transparency.</p>
+    <p class="lead"><strong>Mission:</strong> Democratize access to blockchain tools, allowing everyone to experience secure, rewarding decentralized finance.</p>
+  </div>
+</section>
+
+<!-- CORE FEATURES -->
+<section>
+  <div class="panel">
+    <h2>Core Features</h2>
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px">
+      <div>
+        <h4 style="margin:6px 0">Multi-layer Yield Architecture</h4>
+        <p class="lead">Optimized rewards for long-term sustainability.</p>
+      </div>
+      <div>
+        <h4 style="margin:6px 0">$VELORA Vaults</h4>
+        <p class="lead">Secure staking & automated yield aggregation.</p>
+      </div>
+      <div>
+        <h4 style="margin:6px 0">Community Governance</h4>
+        <p class="lead">Token holders drive upgrades, rewards, and protocol decisions.</p>
+      </div>
+      <div>
+        <h4 style="margin:6px 0">Cross-chain Scalability</h4>
+        <p class="lead">Seamless integration beyond BNB Chain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOKEN DETAILS -->
+<section>
+  <div class="panel">
+    <h2>Token Details</h2>
+    <p class="lead"><strong>Token:</strong> $VELORA</p>
+    <p class="lead"><strong>Total Supply:</strong> 1,000,000,000 $VELORA</p>
+    <p class="lead"><strong>Blockchain:</strong> BNB Smart Chain (BEP‑20) • <strong>Decimals:</strong> 18</p>
+    <p class="lead"><strong>Utility:</strong> Staking, governance, liquidity incentives, yield rewards, ecosystem participation</p>
+  </div>
+</section>
+
+<!-- TOKENOMICS -->
+<section id="tokenomics">
+  <div class="panel">
+    <h2>Tokenomics</h2>
+    <table>
+      <thead>
+        <tr><th>Category</th><th>Allocation</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Public Sale</td><td>30%</td><td>Presale & main sale for investors</td></tr>
+        <tr><td>Team & Advisors</td><td>15%</td><td>24-month vesting for long-term commitment</td></tr>
+        <tr><td>Ecosystem & Partnerships</td><td>20%</td><td>Strategic integrations and growth initiatives</td></tr>
+        <tr><td>Staking & Yield Rewards</td><td>25%</td><td>Incentivizing liquidity providers & holders</td></tr>
+        <tr><td>Community & Marketing</td><td>10%</td><td>Community campaigns, airdrops & engagement</td></tr>
+      </tbody>
+    </table>
+
+    <h4 style="margin-top:14px">Investor Highlights</h4>
+    <ul style="margin:8px 0 0 18px;color:var(--muted)">
+      <li>Team & advisor tokens locked to prevent early sell-offs</li>
+      <li>Vaults provide sustainable APYs for long-term holders</li>
+      <li>Governance rights empower holders to shape the protocol</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <div class="panel">
+    <h2>Roadmap</h2>
+    <div class="grid-3">
+      <div class="road-step">
+        <strong>Q4 2025 — Launch Phase</strong>
+        <p class="lead">$VELORA presale & public sale<br>Smart contract deployment<br>Initial liquidity & staking pools</p>
+      </div>
+      <div class="road-step">
+        <strong>Q1 2026 — Expansion Phase</strong>
+        <p class="lead">$VELORA Vaults launch<br>Cross-chain integration planning<br>Community governance portal</p>
+      </div>
+      <div class="road-step">
+        <strong>Q2 2026 — Adoption Phase</strong>
+        <p class="lead">Multi-chain expansion begins<br>Strategic partnerships<br>Advanced yield strategy implementation</p>
+      </div>
+    </div>
+
+    <div style="margin-top:12px" class="grid-3">
+      <div class="road-step">
+        <strong>Q3 2026 — Maturity Phase</strong>
+        <p class="lead">Full cross-chain interoperability<br>Continuous protocol upgrades via governance<br>Adoption campaigns & long-term sustainability</p>
+      </div>
+      <div class="road-step">
+        <strong>—</strong>
+        <p class="lead">&nbsp;</p>
+      </div>
+      <div class="road-step">
+        <strong>—</strong>
+        <p class="lead">&nbsp;</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY INVEST -->
+<section>
+  <div class="panel">
+    <h2>Why Invest in $VELORA</h2>
+    <div class="why-list">
+      <div>
+        <strong>Community-Driven</strong>
+        <p class="lead">Built for users, governed by token holders.</p>
+      </div>
+      <div>
+        <strong>High Utility</strong>
+        <p class="lead">Multiple ways to earn, stake, and participate.</p>
+      </div>
+      <div>
+        <strong>Sustainable Growth</strong>
+        <p class="lead">Multi-layer rewards & vault strategies.</p>
+      </div>
+      <div>
+        <strong>Transparent & Secure</strong>
+        <p class="lead">Open-source, audited smart contracts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>$VELORA — Built by the community. NFA. DYOR.</p>
+  <p style="margin-top:8px"><small>Presale address: <code style="background:transparent;border:none;color:#aaf;">0x2286FAF7CE8Deb6747Ea1a6E22746D18B155E84F</code></small></p>
+</footer>
+
+  </div>  <!-- Optional small script for copy address action (user can add) -->  <script>
+    // Add simple copy-to-clipboard if user clicks the presale field
+    document.addEventListener('click', function(e){
+      if(e.target && e.target.classList && e.target.classList.contains('presale-field')){
+        const text = e.target.innerText.trim();
+        navigator.clipboard?.writeText(text).then(()=>{
+          const old = e.target.innerText;
+          e.target.innerText = 'Copied ✓ ' + text;
+          setTimeout(()=> e.target.innerText = old,1500);
+        }).catch(()=>{});
+      }
+    });
+  </script>  <!--
+    NOTE: Above HTML includes embedded styles for convenience.
+    If you prefer separate files, copy the <style> block into styles.css and
+    replace the <style> block with: <link rel="stylesheet" href="styles.css">
+
+    The embedded CSS is designed to visually match the reference site (dark, glassy, rounded panels).
+  --></body>
+</html>
